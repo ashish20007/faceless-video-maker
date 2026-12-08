@@ -1,0 +1,16 @@
+{
+  "out": "out/empires.mp4",
+  "format": "short",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-6%",
+  "pitch": "-6Hz",
+  "hook": ["EVERY EMPIRE", "FALLS"],
+  "images": "img",
+  "lines": [
+    {"say": "Every empire in history believed it would last forever.", "img": ["empire"]},
+    {"say": "They built towers to touch the sky.", "img": ["babel"]},
+    {"say": "They filled their halls with the greatest minds alive.", "img": ["athens"]},
+    {"say": "And still, one by one, they turned to dust.", "img": ["ruins", "ruins"]},
+    {"say": "The stars watched all of it, and did not care.", "img": ["stars"]}
+  ]
+}
